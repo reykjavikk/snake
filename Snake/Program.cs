@@ -1,1 +1,3 @@
-﻿Console.WriteLine("Hello, World!");
+﻿Window.SetWindowSettings();
+Cursor.SetCursorSettings();
+Console.ReadKey();

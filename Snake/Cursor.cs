@@ -7,6 +7,7 @@ public static class Cursor
         int CenterW = Console.WindowWidth / 2;
         Console.SetCursorPosition(CenterW, CenterH);
         Console.CursorVisible = true;
+        
 
     }
 

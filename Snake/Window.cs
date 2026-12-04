@@ -8,6 +8,7 @@ public static class Window
         Console.WindowHeight = 25;
         string border = new string('-', Console.WindowWidth);
         string lateral_border = '-' + new string(' ', Console.WindowWidth - 2) + '-';
+        Console.SetWindowSize(Console.WindowWidth, Console.WindowHeight);
         for (int i = 1; i <= Console.WindowHeight; i++)
         {
             if (i == 1 || i == Console.WindowHeight)

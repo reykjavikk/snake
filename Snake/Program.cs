@@ -1,3 +1,4 @@
 ﻿Window.SetWindowSettings();
 Cursor.SetCursorSettings();
-Head.HeadMovement();
+Snake.StartSnake();   
+

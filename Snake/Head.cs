@@ -1,48 +1,49 @@
+
+
 public static class Head
 {
-    public static void HeadMovement()
+    public static void HeadMovement(ConsoleKeyInfo key)
     {
-        while(true)
-        {
-            ConsoleKeyInfo keyInfo = Console.ReadKey(intercept: true);
-           
-            if(keyInfo.Key == ConsoleKey.W)
-            {
-                Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
-                Console.Write("  ");
-                Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop - 1);
-                Console.Write("@@");
+
+        ConsoleKeyInfo keyInfo = key;
         
-            }
-            else if (keyInfo.Key == ConsoleKey.S)
-            {
-                Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
-                Console.Write("  ");
-                Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop + 1);
-                Console.Write("@@");
-
-
-            }
-           
-            else if (keyInfo.Key == ConsoleKey.A)
-            {
-                Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
-                Console.Write("  ");
-                Console.SetCursorPosition(Console.CursorLeft - 3, Console.CursorTop);
-                Console.Write("@@");
-
-
-            }
-            else if (keyInfo.Key == ConsoleKey.D)
-            {
-                Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
-                Console.Write("  ");
-                Console.SetCursorPosition(Console.CursorLeft - 1, Console.CursorTop);
-                Console.Write("@@");
-
-            }
+        if (keyInfo.Key == ConsoleKey.W || keyInfo.Key == ConsoleKey.F)
+        {
+            Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
+            Console.Write("  ");
+            Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop - 1);
+            Console.Write("##");
 
         }
+        else if (keyInfo.Key == ConsoleKey.S)
+        {
+            Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
+            Console.Write("  ");
+            Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop + 1);
+            Console.Write("##");
+
+
+        }
+
+        else if (keyInfo.Key == ConsoleKey.A)
+        {
+            Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
+            Console.Write("  ");
+            Console.SetCursorPosition(Console.CursorLeft - 4, Console.CursorTop);
+            Console.Write("##");
+
+
+        }
+        else if (keyInfo.Key == ConsoleKey.D)
+        {
+            Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
+            Console.Write("  ");
+            Console.SetCursorPosition(Console.CursorLeft, Console.CursorTop);
+            Console.Write("##");
+
+        }
+
+
 
     }
 }

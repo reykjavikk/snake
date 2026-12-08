@@ -2,12 +2,12 @@
 
 public static class Head
 {
-    public static void HeadMovement(ConsoleKeyInfo key)
+    public static void HeadMovement(ConsoleKey key)
     {
 
-        ConsoleKeyInfo keyInfo = key;
+        ConsoleKey keyInfo = key;
         
-        if (keyInfo.Key == ConsoleKey.W || keyInfo.Key == ConsoleKey.F)
+        if (keyInfo == ConsoleKey.W)
         {
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
             Console.Write("  ");
@@ -15,7 +15,7 @@ public static class Head
             Console.Write("##");
 
         }
-        else if (keyInfo.Key == ConsoleKey.S)
+        else if (keyInfo == ConsoleKey.S)
         {
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
             Console.Write("  ");
@@ -25,7 +25,7 @@ public static class Head
 
         }
 
-        else if (keyInfo.Key == ConsoleKey.A)
+        else if (keyInfo == ConsoleKey.A)
         {
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
             Console.Write("  ");
@@ -34,7 +34,7 @@ public static class Head
 
 
         }
-        else if (keyInfo.Key == ConsoleKey.D)
+        else if (keyInfo == ConsoleKey.D)
         {
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
             Console.Write("  ");

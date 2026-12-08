@@ -3,7 +3,7 @@ public static class Snake
 {
     public static void StartSnake()
     {
-        int SegmentCounter = 0;
+        int segmentCounter = 0;
         List<Tail> tail_segments = new List<Tail>();
         ConsoleKey last_key = ConsoleKey.None;
         ConsoleKeyInfo keyInfo = Console.ReadKey(true);
@@ -39,43 +39,43 @@ public static class Snake
             {
                 last_key = keyInfo.Key;
             }
-            int CursorPositionBefore_W = Console.CursorLeft;
-            int CursorPositionBefore_H = Console.CursorTop;
+            int cursorPositionBefore_W = Console.CursorLeft;
+            int cursorPositionBefore_H = Console.CursorTop;
 
             apple.PrintApple();
-            Console.SetCursorPosition(CursorPositionBefore_W, CursorPositionBefore_H);
-            if ((apple.applePosX == Console.CursorLeft - 2 && apple.applePosY == Console.CursorTop) ||
-                (apple.applePosX + 1 == Console.CursorLeft - 2 && apple.applePosY == Console.CursorTop) ||
-                (apple.applePosX == Console.CursorLeft - 1 && apple.applePosY == Console.CursorTop))
+            Console.SetCursorPosition(cursorPositionBefore_W, cursorPositionBefore_H);
+            if ((apple.ApplePosX == Console.CursorLeft - 2 && apple.ApplePosY == Console.CursorTop) ||
+                (apple.ApplePosX + 1 == Console.CursorLeft - 2 && apple.ApplePosY == Console.CursorTop) ||
+                (apple.ApplePosX == Console.CursorLeft - 1 && apple.ApplePosY == Console.CursorTop))
             {
                 apple.CleanApple();
-                Console.SetCursorPosition(CursorPositionBefore_W, CursorPositionBefore_H);
+                Console.SetCursorPosition(cursorPositionBefore_W, cursorPositionBefore_H);
                 apple = new Apple();
-                SegmentCounter++;
+                segmentCounter++;
             }
 
 
             Head.HeadMovement(last_key);
 
             
-            int CursorPositionAfter_W = Console.CursorLeft;
-            int CursorPositionAfter_H = Console.CursorTop;
-            if (SegmentCounter > 0)
+            int cursorPositionAfter_W = Console.CursorLeft;
+            int cursorPositionAfter_H = Console.CursorTop;
+            if (segmentCounter > 0)
             {
-                Tail segment = new Tail(CursorPositionBefore_W, CursorPositionBefore_H);
+                Tail segment = new Tail(cursorPositionBefore_W, cursorPositionBefore_H);
                 tail_segments.Insert(0, segment);
 
             }
             int i = 0;
-            if (SegmentCounter > 0)
+            if (segmentCounter > 0)
             {
                 Tail.TailSegmentCleaner(tail_segments[tail_segments.Count - 1]);
 
             }
-            while (i < SegmentCounter)
+            while (i < segmentCounter)
             {   
-                if (CursorPositionAfter_W == tail_segments[i].Segment_Pos_W && 
-                    CursorPositionAfter_H == tail_segments[i].Segment_Pos_H)
+                if (cursorPositionAfter_W == tail_segments[i].Segment_Pos_W && 
+                    cursorPositionAfter_H == tail_segments[i].Segment_Pos_H)
                 {
                     Cursor.SetCursorSettings();
                     Console.WriteLine("Глист умер");
@@ -86,11 +86,11 @@ public static class Snake
                 i++;
             }
             
-            if (tail_segments.Count > SegmentCounter)
+            if (tail_segments.Count > segmentCounter)
             {
                 tail_segments.RemoveAt(tail_segments.Count - 1);
             }
-            Console.SetCursorPosition(CursorPositionAfter_W, CursorPositionAfter_H);
+            Console.SetCursorPosition(cursorPositionAfter_W, cursorPositionAfter_H);
 
             Thread.Sleep(125);
         }

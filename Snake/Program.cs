@@ -1,4 +1,5 @@
 ﻿Window.SetWindowSettings();
 Cursor.SetCursorSettings();
-Snake.StartSnake();   
+var snake = new Snake();
+snake.StartSnake();
 

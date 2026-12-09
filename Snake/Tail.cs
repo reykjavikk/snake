@@ -8,25 +8,22 @@ public class Tail
         Segment_Pos_H = 0;
         Segment_Pos_W = 0;
     }
+
     public Tail(int Pos_W, int Pos_H)
     {
         Segment_Pos_H = Pos_H;
         Segment_Pos_W = Pos_W;
     }
-    public static void TailSegmentMovement(Tail seg)
-    {
 
-        int pos_h = seg.Segment_Pos_H;
-        int pos_w = seg.Segment_Pos_W;
-        Console.SetCursorPosition(pos_w - 2, pos_h);
+    public void TailSegmentMovement()
+    {
+        Console.SetCursorPosition(Segment_Pos_W - 2, Segment_Pos_H);
         Console.Write("██");
-
     }
-    public static void TailSegmentCleaner(Tail seg)
+
+    public void TailSegmentCleaner()
     {
-        int pos_h = seg.Segment_Pos_H;
-        int pos_w = seg.Segment_Pos_W;
-        Console.SetCursorPosition(pos_w - 2, pos_h);
+        Console.SetCursorPosition(Segment_Pos_W - 2, Segment_Pos_H);
         Console.Write("  ");
     }
 }

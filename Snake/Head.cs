@@ -1,19 +1,15 @@
-
-
-public static class Head
+public class Head
 {
-    public static void HeadMovement(ConsoleKey key)
+    public void HeadMovement(ConsoleKey key)
     {
-
         ConsoleKey keyInfo = key;
-        
+
         if (keyInfo == ConsoleKey.W)
         {
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
             Console.Write("  ");
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop - 1);
             Console.Write("##");
-
         }
         else if (keyInfo == ConsoleKey.S)
         {
@@ -21,18 +17,13 @@ public static class Head
             Console.Write("  ");
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop + 1);
             Console.Write("##");
-
-
         }
-
         else if (keyInfo == ConsoleKey.A)
         {
             Console.SetCursorPosition(Console.CursorLeft - 2, Console.CursorTop);
             Console.Write("  ");
             Console.SetCursorPosition(Console.CursorLeft - 4, Console.CursorTop);
             Console.Write("##");
-
-
         }
         else if (keyInfo == ConsoleKey.D)
         {
@@ -40,10 +31,6 @@ public static class Head
             Console.Write("  ");
             Console.SetCursorPosition(Console.CursorLeft, Console.CursorTop);
             Console.Write("##");
-
         }
-
-
-
     }
 }
